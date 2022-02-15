@@ -30,7 +30,6 @@
 ```
 * `\data\}applications\Формы\}NAMESPACE\User\Form-1.view`
 ```
-\data\}applications\Формы\}NAMESPACE\User\Form-1.view
 FILE_FORMAT=100
 ENTRYNAME=Form-1
 ENTRYTYPE=view
