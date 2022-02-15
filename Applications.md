@@ -18,6 +18,7 @@
   |`Публикация`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`публичный`|в `Architect`, куб->представления, `Публиковать`|файл `Form-1.vue` перемещается из `data\NAMESPACE\User\cube1}vues` в `data\cube1}vues`|
   |`Удаление`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`частный`|в `Architect`, Приложения|т.к. частная вьюха опубликованная ранее стала неактуальной|
   |`Публикация`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`публичный`|в `Architect` перетаскиванием в папку Приложения|`Form-1.view`|
+  |`Публикация`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`публичный`|в `Architect`, куб->представления, `Публиковать`|файл `Form-1.vue` перемещается из `data\NAMESPACE\User\cube1}vues` в `data\cube1}vues`|
 
 
 * `\data\cube1.Form-1.admin.blb`
