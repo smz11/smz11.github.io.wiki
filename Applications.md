@@ -13,10 +13,14 @@
   
 |Действие|Объект|Тип|Действие подробно|Последствия|
   |---|:-:|:-:|:-:|---|
-  |`Создание`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`публичный`|Открыли куб для просмотра в `Architect`, сохранили private Cube view|cube1.Form-1.admin.blb|
+  |`Создание`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`публичный`|Открыли куб для просмотра в `Architect`, сохранили private Cube view|`cube1.Form-1.admin.blb`, `\data\NAMESPACE\User\cube1}vues\Form-1.vue`|
   |`Публикация`|[`Cube view`](https://www.ibm.com/docs/ru/cognos-tm1/10.2.2?topic=SS9RXT_10.2.2/com.ibm.swg.ba.cognos.tm1_ug.10.2.2.doc/t_creatinganewcubeview_n1209d4.html#CreatingaNewCubeView_N1209D4)|`частный`|ПО ФАКТУ: через `Architect` перетаскиванием в папку Applications||
-* \data\cube1.Form-1.admin.blb
+* `\data\cube1.Form-1.admin.blb`
 ```
 <?xml version="1.0" encoding="utf-8"?><ViewProperties><RowDimensions></RowDimensions></ViewProperties>
+```
+* `\data\NAMESPACE\User\cube1}vues\Form-1.vue`
+```
+Данные
 ```
 *
