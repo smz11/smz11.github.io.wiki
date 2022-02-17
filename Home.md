@@ -9,4 +9,4 @@
 - [ ] регламент разработки
 - [ ] аудит проектов
 
-:point_right:[`NOVOBI`](Novo BI)
+:point_right:[`NovoBI`](NovoBI)
