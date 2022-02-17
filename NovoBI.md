@@ -81,11 +81,50 @@ WebAppDbSettings - конфиг в корне данной папки (37')
 
 IIS manager - добавляем сайт novoforecast. физич.путь: c:\NOVOBI\ex\web\publish
 
-Первый вход: задается парль админа (можно удалить пользователя в базе если что)
+Первый вход: задается пароль админа (можно удалить пользователя в базе если что)
 Загрузить лицензию в меню администрирование - лицензия
 
 Проверить настройки сервера управления (Control server)
-# 3. GMCS + NovoBI. Обучение. Нормализация и подготовка данных-20211102_150349-Запись собрания                              
+# 3. GMCS + NovoBI. Обучение. Нормализация и подготовка данных-20211102_150349-Запись собрания
+ETL-база
+RawCustomerData
+RawLocations
+RawProductData
+RawSalesData
+
+RawProductData
+ProductTopLevelData = 3
+OriginProductID - уникальный ИД клиента
+ProductName - Имя
+AuxProductName - Доп.имя
+IsArchived = 0
+ClassificationLevelCode1 - код
+ClassificationLevelName1 - имя
+ClassificationLevelCode2 - код
+ClassificationLevelName2 - имя
+ClassificationLevelCode3 - код
+ClassificationLevelName3 - имя
+
+RawCustomerData
+ClientTopLevelData = 2
+уровень0 1 2
+
+RawLocations
+взяли из продуктов
+
+RawSalesData
+LocationCode
+OriginProductID
+OriginCustomerID
+20'
+проверка связности записей со справочниками
+проверка на наличие дубликатов
+можем вытащить из RawSalesData недостающие данные, или еще откуда-нибудь если надо
+25' разобраться, по чему заказчик хочет прогнозировать
+32' предрасчет факторов
+36' скрипты загрузки в основную базу(не успели)
+
+
 # 4. GMCS + NovoBI. Обучение. Нормализация и подготовка данных Часть 2-20211108_150124-Запись собрания                      
 # 5. GMCS + NovoBI. Обучение работе с сервером прогнозирования системы NF Ent                                               
 # 6. GMCS + NovoBI. . 1-е занятие по факторам                                                                               
