@@ -13,3 +13,4 @@
 
 # Блоки
 :point_right:[`sys{ImportBlock`](sys{ImportBlock)  
+[Импорт блоков](Импорт блоков)
